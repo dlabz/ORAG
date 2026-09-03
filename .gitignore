@@ -1,0 +1,6 @@
+node_modules
+dist
+.ontology_cache
+.rag_cache
+*.log
+.DS_Store
