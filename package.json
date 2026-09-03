@@ -6,8 +6,13 @@
   "main": "./src/index.js",
   "types": "./src/index.d.ts",
   "bin": {
-    "ontological-rag": "./src/cli/cli.js",
-    "ontorag": "./src/cli/cli.js"
+    "orag": "./src/cli/cli.js",
+    "ontorag": "./src/cli/cli.js",
+    "ontological-rag": "./src/cli/cli.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/dlabz/ORAG.git"
   },
   "files": [
     "src",
